@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "date_key": "2026-11-30",
+  "page_date": "Lundi 30 novembre 2026",
+  "items": [
+    {
+      "category": "telecom",
+      "product": "Arcep",
+      "criticality": "important",
+      "impact": "Les réseaux mobiles 2G puis 3G vont être éteints : les téléphones et équipements qui ne fonctionnent qu'avec ces anciennes technologies cesseront de marcher.",
+      "technical_detail": "Recommandations de l'Arcep du 27/11/2026 sur l'extinction de la 3G. Extinction 2G terminée au plus tard fin 2026 (Orange terminée le 20/10/2026). Extinction 3G prévue de 2028 à fin 2029 (Orange 2028, SFR fin 2028, Bouygues Telecom fin 2029). Au moins deux millions de terminaux sans VoLTE pourraient être concernés.",
+      "source": "Arcep",
+      "date": "27/11/2026",
+      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/extinction-des-reseaux-mobiles-2g-et-3g-271126.html"
+    }
+  ]
+}
