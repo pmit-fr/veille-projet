@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-12",
+  "page_date": "Vendredi 11 décembre 2026",
+  "items": [
+    {
+      "category": "rgpd",
+      "product": "CNIL",
+      "criticality": "important",
+      "impact": "La CNIL rappelle par l'exemple que l'absence de double authentification, des droits d'accès trop larges et le manque de journalisation peuvent mener à une mise en demeure après une fuite de données.",
+      "technical_detail": "Mise en demeure publique MED-2026-199 du 26 novembre 2026 (publiée le 10/12/2026) visant le ministère de l'Action et des Comptes publics après deux violations de données de l'été 2026. Manquements relevés : pas de durée de conservation, pas d'authentification multifacteur sur les accès distants, usage d'ordinateurs personnels, droits d'accès excessifs, absence de cloisonnement, traçabilité et alertes insuffisantes. Délai de mise en conformité : six mois. Utilisable comme grille de vérification (MFA, BYOD, moindre privilège, segmentation, logs).",
+      "source": "CNIL",
+      "date": "10/12/2026",
+      "url": "https://cnil.fr/fr/mise-en-demeure-dgfip"
+    },
+    {
+      "category": "telecom",
+      "product": "Arcep",
+      "criticality": "info",
+      "impact": "Presque tous les locaux en France peuvent désormais être raccordés à la fibre, tandis que les abonnements sur le réseau cuivre continuent de baisser.",
+      "technical_detail": "Observatoire du haut et très haut débit fixe à fin septembre 2026 : 43,3 millions de locaux raccordables à la fibre sur 45,2 millions (95,7 %), 1,9 million restant à raccorder ; 28,6 millions d'abonnements fibre (86 % des abonnements internet) ; 2,9 millions d'abonnements haut débit (cuivre/DSL), en baisse de 270 000 sur le trimestre.",
+      "source": "Arcep",
+      "date": "10/12/2026",
+      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-101226.html"
+    }
+  ]
+}
