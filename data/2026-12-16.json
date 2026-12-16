@@ -1,6 +1,17 @@
 {
   "schema": 1,
   "date_key": "2026-12-16",
-  "page_date": "Mardi 15 décembre 2026",
-  "items": []
+  "page_date": "Mercredi 16 décembre 2026",
+  "items": [
+    {
+      "category": "telecom",
+      "product": "Arcep",
+      "criticality": "info",
+      "impact": "L'Arcep a publié la liste des communes où les prix de gros de la fibre optique dédiée aux entreprises seront encadrés en 2027, ce qui peut influencer les offres proposées par les opérateurs selon la commune.",
+      "technical_detail": "Zonage définitif 2027 de la fibre optique dédiée (BLOD) : zone ZF1 sans obligation tarifaire pour Orange (244 communes en 2027 contre 238 en 2026) ; zone ZF2 avec tarifs non excessifs et test de reproductibilité tarifaire, déclinée en ZF2-A et ZF2-B selon le niveau de concurrence. Fichiers Excel/CSV disponibles. Cadre : décision Arcep n° 2023-2803 du 18 décembre 2023.",
+      "source": "Arcep",
+      "date": "15/12/2026",
+      "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/zonage-fibre-dediee-151226.html"
+    }
+  ]
 }
