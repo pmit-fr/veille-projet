@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-17",
+  "page_date": "Jeudi 17 décembre 2026",
+  "items": [
+    {
+      "category": "rgpd",
+      "product": "CEPD (EDPB)",
+      "criticality": "info",
+      "impact": "Les prestataires informatiques qui traitent des données pour le compte d'une entreprise pourront obtenir un label européen « Sous-traitant RGPD », utile pour vérifier le sérieux d'un fournisseur.",
+      "technical_detail": "Le 15 décembre 2026, le CEPD a approuvé les critères de certification « GDPR Processor » de la CNIL comme sceau européen de protection des données (art. 42(5) RGPD, avis 39/2026). Certification volontaire, délivrée par un organisme accrédité. Le même jour : avis 38/2026 sur l'article 10 RGPD (données relatives aux infractions pénales).",
+      "source": "CEPD (EDPB)",
+      "date": "16/12/2026",
+      "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en"
+    }
+  ]
+}
