@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-18",
+  "page_date": "Vendredi 18 décembre 2026",
+  "items": [
+    {
+      "category": "rgpd",
+      "product": "CEPD / UODO (autorité polonaise de protection des données)",
+      "criticality": "important",
+      "impact": "Une entreprise de livraison a été sanctionnée car ses sous-traitants manipulaient des données sans contrat RGPD signé : tout prestataire qui touche à des équipements ou des données doit être encadré par un contrat.",
+      "technical_detail": "Amende totale de 2 728 232 EUR : absence d'accords de sous-traitance (art. 28) avec des transporteurs externes, habilitations du personnel générées automatiquement après un test et jugées non valables (art. 5, 29, 32), absence de politique interne d'attribution des accès (art. 24(2)).",
+      "source": "CEPD (EDPB)",
+      "date": "17/12/2026",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en"
+    },
+    {
+      "category": "telecom",
+      "product": "Arcep",
+      "criticality": "info",
+      "impact": "La fibre représente désormais deux tiers des abonnements internet des entreprises, tandis que les anciennes lignes téléphoniques (RTC) reculent fortement.",
+      "technical_detail": "Observatoire annuel 2025, résultats définitifs : 67 % des abonnements internet entreprises en fibre (+8 points en un an), environ 150 000 nouveaux abonnements fibre entreprises en 2025 ; le RTC pèse encore 27 % des abonnements téléphoniques des entreprises ; coût moyen d'un accès haut/très haut débit entreprise d'environ 91 EUR HT/mois.",
+      "source": "Arcep",
+      "date": "17/12/2026",
+      "url": "https://www.arcep.fr/cartes-et-donnees/nos-publications-chiffrees/observatoire-des-marches-des-communications-electroniques-en-france/marche-communications-electroniques-france-2025-resultats-definitifs.html"
+    },
+    {
+      "category": "sauvegarde",
+      "product": "Veeam Backup & Replication 13.2",
+      "criticality": "important",
+      "impact": "Le serveur de sauvegarde Veeam en version appliance ne se sauvegarde plus lui-même par défaut : il faut le protéger avec la sauvegarde de configuration prévue à cet effet.",
+      "technical_detail": "KB4969 : les jobs vSphere/Hyper-V ignorent la Veeam Software Appliance (et le nœud secondaire HA) avec un avertissement. Contournement possible via le paramètre VsaSelfBackupEnabled=1, déconseillé par l'éditeur (gel de VM, risques sur les tâches en cours) ; solutions supportées : Configuration Backup et VSA High Availability.",
+      "source": "Veeam",
+      "date": "17/12/2026",
+      "url": "https://www.veeam.com/kb4969"
+    },
+    {
+      "category": "wifi",
+      "product": "Ubiquiti UniFi Design Center",
+      "criticality": "info",
+      "impact": "L'outil de plan Wi-Fi d'Ubiquiti a été mis à jour pour mieux prévoir la couverture des nouveaux locaux sur plusieurs étages.",
+      "technical_detail": "Version 2026-12-17 : ajout des trémies (escaliers, atriums) prises en compte dans la prédiction de couverture Wi-Fi, options de montage en baie, partage de projet amélioré ; correction de la hauteur des bornes en vue 3D multi-étages.",
+      "source": "Ubiquiti Community",
+      "date": "17/12/2026",
+      "url": "https://community.ui.com/releases/UniFi-Design-Center-2026-12-17/e2d36c7c-9e22-493a-bfea-d8e26532888a"
+    }
+  ]
+}
