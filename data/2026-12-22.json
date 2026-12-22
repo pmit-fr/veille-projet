@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "date_key": "2026-12-22",
+  "page_date": "Mardi 22 décembre 2026",
+  "items": [
+    {
+      "category": "rgpd",
+      "product": "CNIL / CEPD",
+      "criticality": "info",
+      "impact": "Une certification européenne permettra bientôt de vérifier qu'un prestataire informatique qui manipule des données personnelles respecte le RGPD, ce qui aidera à choisir ses sous-traitants.",
+      "technical_detail": "Référentiel « Sous-traitant RGPD » approuvé par le CEPD en plénière le 15/12/2026 : 76 critères + annexe sécurité de 26 critères, validité 3 ans. Demandes de certification pas encore ouvertes (agrément des organismes certificateurs en cours avec le Cofrac). Webinaire CNIL prévu le 2 mars 2027.",
+      "source": "CNIL",
+      "date": "21/12/2026",
+      "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd"
+    }
+  ]
+}
